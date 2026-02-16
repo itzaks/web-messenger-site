@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Web Messenger</title>
+    <style>
+        :root {
+            --bg: #fff;
+            --text: #1d1d1f;
+            --muted: #6e6e73;
+            --border: #d2d2d7;
+            --accent: #0071e3;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #1d1d1f;
+                --text: #f5f5f7;
+                --muted: #a1a1a6;
+                --border: #424245;
+                --accent: #2997ff;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 2rem 1.5rem;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+        .subtitle {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        p {
+            margin-bottom: 1rem;
+            color: var(--text);
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Web Messenger for macOS</p>
+
+    <h2>Overview</h2>
+    <p>
+        Web Messenger is a lightweight macOS application that provides a native window
+        to access <a href="https://www.messenger.com">messenger.com</a> using Apple's
+        built-in WebKit engine. The app does not operate any servers and does not collect,
+        store, process, or transmit any user data.
+    </p>
+
+    <h2>Data Collection</h2>
+    <p>
+        <strong>We do not collect any data.</strong> Web Messenger has no analytics,
+        no tracking, no telemetry, and no third-party SDKs. The app contains no
+        advertising frameworks.
+    </p>
+
+    <h2>Cookies &amp; Website Data</h2>
+    <p>
+        Web Messenger uses the standard WebKit data store on your Mac to allow
+        messenger.com to function (login sessions, preferences, etc.). This data is
+        stored locally on your device and is never accessed or transmitted by
+        Web Messenger. You can clear this data at any time through macOS system settings.
+    </p>
+
+    <h2>Notifications</h2>
+    <p>
+        Web Messenger bridges the web Notification API to native macOS notifications
+        so you can receive message alerts. Notification content is processed entirely
+        on your device and is never sent to any external server operated by us.
+    </p>
+
+    <h2>Network Access</h2>
+    <p>
+        The app requires outgoing network access solely to load messenger.com and its
+        associated resources. All network communication occurs directly between your
+        device and Meta's servers — Web Messenger does not proxy, intercept, or
+        modify any traffic.
+    </p>
+
+    <h2>File Access</h2>
+    <p>
+        When you choose to upload a file in a Messenger conversation, the app presents
+        a native macOS file picker. Only files you explicitly select are accessible to
+        the web page, and only with read-only permission.
+    </p>
+
+    <h2>Third-Party Services</h2>
+    <p>
+        Web Messenger loads content from messenger.com, which is operated by Meta
+        Platforms, Inc. Your use of Messenger is subject to
+        <a href="https://www.facebook.com/privacy/policy/">Meta's Privacy Policy</a>.
+        Web Messenger is not affiliated with or endorsed by Meta.
+    </p>
+
+    <h2>Children's Privacy</h2>
+    <p>
+        Web Messenger does not knowingly collect information from children under 13.
+        The app relies on Meta's Messenger service, which has its own age requirements.
+    </p>
+
+    <h2>Changes to This Policy</h2>
+    <p>
+        Any updates to this privacy policy will be posted on this page with a revised
+        date below.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+        If you have questions about this privacy policy, please open an issue on our
+        <a href="https://github.com/itzaks/web-messenger/issues">GitHub repository</a>.
+    </p>
+
+    <div class="footer">
+        <p>Last updated: February 16, 2026</p>
+        <p>&copy; 2026 Isak Burström. All rights reserved.</p>
+    </div>
+</body>
+</html>

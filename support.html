@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — Web Messenger</title>
+    <style>
+        :root {
+            --bg: #fff;
+            --text: #1d1d1f;
+            --muted: #6e6e73;
+            --border: #d2d2d7;
+            --accent: #0071e3;
+            --card-bg: #f5f5f7;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #1d1d1f;
+                --text: #f5f5f7;
+                --muted: #a1a1a6;
+                --border: #424245;
+                --accent: #2997ff;
+                --card-bg: #2d2d2f;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 2rem 1.5rem;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+        .subtitle {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+        }
+        p {
+            margin-bottom: 1rem;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .card h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 0.35rem;
+        }
+        .card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 0.75rem;
+            padding: 0.5rem 1.25rem;
+            background: var(--accent);
+            color: #fff;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        .btn:hover { text-decoration: none; opacity: 0.9; }
+        details {
+            margin-bottom: 0.75rem;
+        }
+        details summary {
+            cursor: pointer;
+            font-weight: 500;
+            padding: 0.5rem 0;
+        }
+        details p {
+            padding-left: 1rem;
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <h1>Support</h1>
+    <p class="subtitle">Web Messenger for macOS</p>
+
+    <div class="card">
+        <h3>Report a Bug or Request a Feature</h3>
+        <p>The best way to get help is to open an issue on our GitHub repository.</p>
+        <a class="btn" href="https://github.com/itzaks/web-messenger/issues/new">Open an Issue</a>
+    </div>
+
+    <div class="card">
+        <h3>Browse Existing Issues</h3>
+        <p>Check if your question has already been answered or your issue already reported.</p>
+        <a class="btn" href="https://github.com/itzaks/web-messenger/issues">View Issues</a>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+        <summary>Why do I need to log in every time?</summary>
+        <p>
+            Web Messenger uses macOS's standard WebKit data store to persist your login session.
+            If your session is being cleared, check that you are not running any privacy tools
+            that automatically clear website data.
+        </p>
+    </details>
+
+    <details>
+        <summary>I'm not receiving notifications</summary>
+        <p>
+            Make sure you've allowed notifications for Web Messenger in
+            <strong>System Settings → Notifications → Web Messenger</strong>.
+            Also ensure notifications are enabled within Messenger's web settings.
+        </p>
+    </details>
+
+    <details>
+        <summary>The page won't load or shows an error</summary>
+        <p>
+            Check your internet connection. Try clicking the Refresh button in the toolbar.
+            If the issue persists, messenger.com may be experiencing an outage — check
+            <a href="https://downdetector.com/status/facebook-messenger/">Downdetector</a>.
+        </p>
+    </details>
+
+    <details>
+        <summary>Can I use this app to access other websites?</summary>
+        <p>
+            No. Web Messenger is designed exclusively for messenger.com and does not support
+            custom URLs.
+        </p>
+    </details>
+
+    <details>
+        <summary>Is this app affiliated with Meta or Facebook?</summary>
+        <p>
+            No. Web Messenger is an independent app that provides a native macOS wrapper
+            for the Messenger website. It is not affiliated with or endorsed by Meta.
+        </p>
+    </details>
+
+    <h2>System Requirements</h2>
+    <p>macOS 26.0 (Tahoe) or later.</p>
+
+    <div class="footer">
+        <p>&copy; 2026 Isak Burström. All rights reserved.</p>
+        <p><a href="privacy-policy.html">Privacy Policy</a></p>
+    </div>
+</body>
+</html>
